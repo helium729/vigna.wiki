@@ -6,3 +6,4 @@ Tools (gcc, binutils, etc..) can be obtained via the [RISC-V Website](https://ri
 
 **Warning: This project is in devlopment and not fully tested, please don't use in real world!**
 
+This core has an estimated average CPI of 3.8, more tests and contributions are welcomed.
